@@ -1,0 +1,31 @@
+name: "เริ่มโปรเจค"
+description: "เริ่มโปรเจค"
+title: "[ชื่อโปรเจค] "
+type: "เริ่มโปรเจค"
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: "เป้าหมาย (ทำอะไร เพื่อใคร)"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: "ขอบเขต: ทำ / ไม่ทำ"
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: "เกณฑ์ว่าเสร็จ"
+      description: "เขียนเป็น checklist"
+      value: "- [ ] "
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: "เอกสาร/ลิงก์ที่เกี่ยวข้อง (TOR, Proposal, Drive)"
+    validations:
+      required: false

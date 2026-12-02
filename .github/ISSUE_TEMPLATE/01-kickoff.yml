@@ -1,31 +1,61 @@
 name: "เริ่มโปรเจค"
-description: "เริ่มโปรเจค"
+description: "ใช้ 1 ครั้งต่อโปรเจค เมื่อได้รับ TOR/Proposal และจะเริ่มทำงาน"
 title: "[ชื่อโปรเจค] "
 type: "เริ่มโปรเจค"
+projects: ["IGoveApple/1"]
 body:
   - type: textarea
     id: goal
     attributes:
       label: "เป้าหมาย (ทำอะไร เพื่อใคร)"
+      description: "โปรเจคนี้ทำอะไร เพื่อใคร"
+      placeholder: "เช่น ระบบ HR สำหรับพนักงาน 200 คน เพื่อแทนการกรอกแบบฟอร์มกระดาษ"
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: "ผู้ว่าจ้าง / ผู้ขอ"
+      description: "ใครเป็นเจ้าของงานนี้"
+      placeholder: "เช่น อาจารย์ ... / บริษัท ..."
     validations:
       required: true
   - type: textarea
     id: scope
     attributes:
       label: "ขอบเขต: ทำ / ไม่ทำ"
+      description: "ขอบเขตภาพรวมของทั้งโปรเจค"
+      placeholder: "ทำ: ...  /  ไม่ทำ: ..."
     validations:
       required: true
   - type: textarea
     id: done
     attributes:
       label: "เกณฑ์ว่าเสร็จ"
-      description: "เขียนเป็น checklist"
+      description: "เป้าหมายใหญ่ที่ทำให้โปรเจคนี้ถือว่าจบ (เขียนเป็น checklist)"
       value: "- [ ] "
     validations:
       required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: "วันส่งมอบรวม"
+      placeholder: "เช่น 2027-03-31"
+    validations:
+      required: false
+  - type: input
+    id: repos
+    attributes:
+      label: "repo ที่เกี่ยวข้อง"
+      description: "ชื่อ repo ที่ใช้ในโปรเจคนี้ คั่นด้วยเครื่องหมายจุลภาค"
+      placeholder: "เช่น hr-api, hr-web"
+    validations:
+      required: false
   - type: textarea
     id: links
     attributes:
       label: "เอกสาร/ลิงก์ที่เกี่ยวข้อง (TOR, Proposal, Drive)"
+      description: "ลิงก์ TOR / Proposal ที่ได้รับจากอาจารย์ (บังคับ)"
+      placeholder: "วางลิงก์ Drive หรือไฟล์"
     validations:
-      required: false
+      required: true

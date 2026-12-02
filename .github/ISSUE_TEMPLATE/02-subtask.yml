@@ -1,0 +1,29 @@
+name: "งานย่อย"
+description: "งานย่อยของการ์ดโปรเจค ตั้งชื่อขึ้นต้นด้วยกลุ่ม เช่น [Dev] หน้า Login และหลังสร้างแล้วให้ผูกเป็น sub-issue ของการ์ดโปรเจค"
+title: "[กลุ่ม] "
+body:
+  - type: dropdown
+    id: group
+    attributes:
+      label: "กลุ่ม"
+      description: "เริ่ม = kickoff, เอกสาร = เอกสาร, Dev = พัฒนา, เทส = ทดสอบ, ปิด = ปิดโครงการ"
+      options:
+        - "เริ่ม"
+        - "เอกสาร"
+        - "Dev"
+        - "เทส"
+        - "ปิด"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "รายละเอียด"
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: "เกณฑ์ว่าเสร็จ"
+    validations:
+      required: false

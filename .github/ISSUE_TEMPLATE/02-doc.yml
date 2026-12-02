@@ -1,0 +1,62 @@
+name: "Doc"
+description: "requirement, TOR, คู่มือ หรือรายงานที่ต้องจัดทำ"
+title: "[ชื่อโปรเจค] "
+type: "Doc"
+projects: ["IGoveApple/1"]
+body:
+  - type: dropdown
+    id: doctype
+    attributes:
+      label: "ชนิดเอกสาร"
+      options:
+        - "requirement"
+        - "TOR"
+        - "คู่มือ"
+        - "รายงาน"
+        - "อื่นๆ"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: "เป้าหมาย (ทำอะไร เพื่อใคร)"
+      description: "เอกสารนี้ทำอะไร เพื่อใคร"
+      placeholder: "เช่น คู่มือผู้ใช้เพื่อให้พนักงานใหม่ใช้ระบบได้เอง"
+    validations:
+      required: true
+  - type: input
+    id: audience
+    attributes:
+      label: "ผู้อ่าน"
+      description: "ใครจะอ่านเอกสารนี้"
+      placeholder: "เช่น ลูกค้า, ทีม Dev"
+    validations:
+      required: false
+  - type: textarea
+    id: scope
+    attributes:
+      label: "ขอบเขต: ทำ / ไม่ทำ"
+      description: "หัวข้อที่ครอบคลุม / ไม่ครอบคลุม"
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: "เกณฑ์ว่าเสร็จ"
+      description: "เช่น ผ่านการทบทวนในทีม และส่งฉบับสุดท้ายแล้ว (เขียนเป็น checklist)"
+      value: "- [ ] "
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: "ที่เก็บไฟล์"
+      placeholder: "เช่น docs/ ใน repo หรือลิงก์ Drive"
+    validations:
+      required: false
+  - type: textarea
+    id: links
+    attributes:
+      label: "เอกสาร/ลิงก์ที่เกี่ยวข้อง (TOR, Proposal, Drive)"
+    validations:
+      required: false

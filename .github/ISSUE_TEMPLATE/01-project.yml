@@ -1,0 +1,38 @@
+name: "การ์ดโปรเจค"
+description: "การ์ดโปรเจค 1 ใบต่อ 1 repo (PM ใช้ ปกติสร้างผ่านสคริปต์ new-project.sh)"
+title: "ชื่อโปรเจค"
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: "เป้าหมาย"
+      description: "ทำอะไร เพื่อใคร"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: "ขอบเขต: ทำ / ไม่ทำ"
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: "เกณฑ์ว่าเสร็จ"
+      description: "เขียนเป็น checklist"
+      value: "- [ ] "
+    validations:
+      required: true
+  - type: input
+    id: tor
+    attributes:
+      label: "TOR / Proposal"
+      description: "ลิงก์ TOR / Proposal"
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: "เอกสาร/ลิงก์อื่น"
+    validations:
+      required: false
